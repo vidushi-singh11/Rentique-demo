@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ivory: #F8F6F1;
+  --color-white: #FFFFFF;
+  --color-champagne: #E9E0D4;
+  --color-taupe: #B6A99A;
+  --color-mocha: #79685B;
+  --color-espresso: #332A25;
+  --color-charcoal: #292929;
+  --color-sage: #A5AA96;
+  --color-dusty-rose: #C9A9A3;
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-espresso);
+  font-family: Inter, sans-serif;
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Playfair Display', serif;
+}

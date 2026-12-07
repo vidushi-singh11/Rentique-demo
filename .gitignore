@@ -1,0 +1,24 @@
+# Documentation (excluded from upload)
+Documents/
+docs/
+*.md
+!README.md
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Logs & coverage
+*.log
+coverage/
+
+# OS & editor files
+.DS_Store
